@@ -46,6 +46,35 @@
       "source_path": "assets/sources/star_candy_source_green.png"
     },
     {
+      "asset_id": "UI_HEART_ICON",
+      "type": "ui_icon",
+      "runtime_path": "assets/generated/heart_icon.png",
+      "usage": "HUD health heart icon",
+      "status": "generated",
+      "provider_kind": "procedural_pillow",
+      "acceptance": [
+        "red heart",
+        "transparent PNG",
+        "web-safe texture icon",
+        "not font-dependent"
+      ]
+    },
+    {
+      "asset_id": "UI_STAR_ICON",
+      "type": "ui_icon",
+      "runtime_path": "assets/generated/star_icon.png",
+      "usage": "HUD star counter icon",
+      "status": "generated",
+      "provider_kind": "derived_from_image_gen_asset",
+      "acceptance": [
+        "derived from SPR_STAR_CANDY first frame",
+        "tight-cropped",
+        "web-safe texture icon",
+        "not font-dependent"
+      ],
+      "source_path": "assets/generated/star_candy.png"
+    },
+    {
       "asset_id": "SPR_GOAL",
       "type": "goal",
       "runtime_path": "assets/generated/macaron_goal.png",

@@ -54,15 +54,14 @@ func _run() -> void:
 		return
 	if not _check(level.hud != null and level.hud.get_node_or_null("Root/Panel") == null, "hud does not show raw ui atlas fragment"):
 		return
-	var health_label: Label = level.hud.get_node("Root/Health")
 	var stars_label: Label = level.hud.get_node("Root/Stars")
-	var star_icon: Label = level.hud.get_node_or_null("Root/StarIcon")
+	var star_icon: TextureRect = level.hud.get_node_or_null("Root/StarIcon")
 	var level_label: Label = level.hud.get_node("Root/Level")
-	if not _check(health_label.get_theme_color("font_color").r > 0.8 and health_label.get_theme_color("font_color").g < 0.35, "hud hearts use strawberry red"):
+	if not _check(level.hud.has_node("Root/Heart1") and level.hud.has_node("Root/Heart2") and level.hud.has_node("Root/Heart3"), "hud uses texture hearts"):
 		return
-	if not _check(star_icon != null and star_icon.get_theme_color("font_color").r > 0.9 and star_icon.get_theme_color("font_color").g > 0.65, "hud star icon uses butter yellow"):
+	if not _check(level.hud.get_node("Root/Heart1").texture.resource_path == "res://assets/generated/heart_icon.png", "hud hearts use red heart texture"):
 		return
-	if not _check(_has_readable_text_treatment(health_label), "hud hearts have readable outline"):
+	if not _check(star_icon != null and star_icon.texture.resource_path == "res://assets/generated/star_icon.png", "hud star icon uses candy star texture"):
 		return
 	if not _check(_has_readable_text_treatment(stars_label), "hud star counter has readable outline"):
 		return

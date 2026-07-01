@@ -1,6 +1,8 @@
-[gd_scene load_steps=3 format=3]
+[gd_scene load_steps=5 format=3]
 
 [ext_resource type="Script" path="res://scripts/ui/HUD.gd" id="1_hud_script"]
+[ext_resource type="Texture2D" path="res://assets/generated/heart_icon.png" id="2_heart"]
+[ext_resource type="Texture2D" path="res://assets/generated/star_icon.png" id="3_star"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hud_surface"]
 bg_color = Color(1, 0.965, 0.91, 0.74)
@@ -51,35 +53,45 @@ offset_right = 718.0
 offset_bottom = 70.0
 theme_override_styles/panel = SubResource("StyleBoxFlat_hud_surface")
 
-[node name="Health" type="Label" parent="Root"]
+[node name="Heart1" type="TextureRect" parent="Root"]
 layout_mode = 0
 offset_left = 60.0
-offset_top = 28.0
-offset_right = 180.0
-offset_bottom = 66.0
-theme_override_colors/font_color = Color(0.96, 0.25, 0.36, 1)
-theme_override_colors/font_outline_color = Color(1, 0.965, 0.91, 1)
-theme_override_colors/font_shadow_color = Color(0.545, 0.369, 0.29, 0.42)
-theme_override_constants/outline_size = 5
-theme_override_constants/shadow_offset_x = 2
-theme_override_constants/shadow_offset_y = 2
-theme_override_font_sizes/font_size = 28
-text = "♥♥♥"
-
-[node name="StarIcon" type="Label" parent="Root"]
-layout_mode = 0
-offset_left = 220.0
 offset_top = 29.0
-offset_right = 250.0
-offset_bottom = 66.0
-theme_override_colors/font_color = Color(1, 0.78, 0.18, 1)
-theme_override_colors/font_outline_color = Color(0.38, 0.23, 0.25, 1)
-theme_override_colors/font_shadow_color = Color(0.545, 0.369, 0.29, 0.42)
-theme_override_constants/outline_size = 4
-theme_override_constants/shadow_offset_x = 2
-theme_override_constants/shadow_offset_y = 2
-theme_override_font_sizes/font_size = 26
-text = "★"
+offset_right = 91.0
+offset_bottom = 63.0
+texture = ExtResource("2_heart")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Heart2" type="TextureRect" parent="Root"]
+layout_mode = 0
+offset_left = 94.0
+offset_top = 29.0
+offset_right = 125.0
+offset_bottom = 63.0
+texture = ExtResource("2_heart")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Heart3" type="TextureRect" parent="Root"]
+layout_mode = 0
+offset_left = 128.0
+offset_top = 29.0
+offset_right = 159.0
+offset_bottom = 63.0
+texture = ExtResource("2_heart")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="StarIcon" type="TextureRect" parent="Root"]
+layout_mode = 0
+offset_left = 218.0
+offset_top = 28.0
+offset_right = 248.0
+offset_bottom = 64.0
+texture = ExtResource("3_star")
+expand_mode = 1
+stretch_mode = 5
 
 [node name="Stars" type="Label" parent="Root"]
 layout_mode = 0

@@ -9,6 +9,8 @@ ROOT = Path(__file__).resolve().parents[2]
 REQUIRED_ASSETS = {
     "assets/generated/player_mascot.png": (256, 128),
     "assets/generated/sweet_slug.png": (128, 64),
+    "assets/generated/heart_icon.png": (64, 64),
+    "assets/generated/star_icon.png": (64, 64),
     "assets/generated/star_candy.png": (64, 64),
     "assets/generated/macaron_goal.png": (128, 128),
     "assets/generated/macaron_tiles.png": (256, 128),
