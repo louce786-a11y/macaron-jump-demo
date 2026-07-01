@@ -1,0 +1,108 @@
+{
+  "assets": [
+    {
+      "asset_id": "SPR_PLAYER",
+      "provider_kind": "image_gen_reference_chroma_key",
+      "runtime_path": "assets/generated/player_mascot.png",
+      "source_path": "assets/sources/player_mascot_source_green.png",
+      "status": "generated",
+      "type": "character"
+    },
+    {
+      "asset_id": "SPR_SWEET_SLUG",
+      "provider_kind": "image_gen_reference_chroma_key",
+      "runtime_path": "assets/generated/sweet_slug.png",
+      "source_path": "assets/sources/sweet_slug_source_green.png",
+      "status": "generated",
+      "type": "enemy"
+    },
+    {
+      "asset_id": "SPR_STAR_CANDY",
+      "provider_kind": "image_gen_reference_chroma_key",
+      "runtime_path": "assets/generated/star_candy.png",
+      "source_path": "assets/sources/star_candy_source_green.png",
+      "status": "generated",
+      "type": "pickup"
+    },
+    {
+      "asset_id": "SPR_GOAL",
+      "provider_kind": "image_gen_reference_chroma_key",
+      "runtime_path": "assets/generated/macaron_goal.png",
+      "source_path": "assets/sources/macaron_goal_source_green.png",
+      "status": "generated",
+      "type": "goal"
+    },
+    {
+      "asset_id": "TILE_MACARON",
+      "provider_kind": "image_gen_reference_chroma_key",
+      "runtime_path": "assets/generated/macaron_tiles.png",
+      "source_path": "assets/sources/macaron_tiles_source_green.png",
+      "status": "generated",
+      "type": "tileset"
+    },
+    {
+      "asset_id": "PLATFORM_SEGMENT",
+      "provider_kind": "derived_from_image_gen_asset",
+      "runtime_path": "assets/generated/platform_segment.png",
+      "source_path": "assets/generated/macaron_tiles.png",
+      "status": "generated",
+      "type": "tileset_piece"
+    },
+    {
+      "asset_id": "PLATFORM_SMALL",
+      "provider_kind": "derived_from_image_gen_asset",
+      "runtime_path": "assets/generated/platform_small.png",
+      "source_path": "assets/generated/macaron_tiles.png",
+      "status": "generated",
+      "type": "tileset_piece"
+    },
+    {
+      "asset_id": "BG_CREAM_MEADOW",
+      "provider_kind": "image_gen_reference_panorama",
+      "runtime_path": "assets/generated/background_cream_meadow.png",
+      "source_path": "assets/sources/background_cream_meadow_source.png",
+      "status": "generated",
+      "type": "background"
+    },
+    {
+      "asset_id": "BG_FROSTING_ISLANDS",
+      "provider_kind": "image_gen_reference_panorama",
+      "runtime_path": "assets/generated/background_frosting_islands.png",
+      "source_path": "assets/sources/background_frosting_islands_source.png",
+      "status": "generated",
+      "type": "background"
+    },
+    {
+      "asset_id": "BG_MACARON_GATE",
+      "provider_kind": "image_gen_reference_panorama",
+      "runtime_path": "assets/generated/background_macaron_gate.png",
+      "source_path": "assets/sources/background_macaron_gate_source.png",
+      "status": "generated",
+      "type": "background"
+    },
+    {
+      "asset_id": "UI_PANEL",
+      "provider_kind": "image_gen_reference_chroma_key",
+      "runtime_path": "assets/generated/ui_panel.png",
+      "source_path": "assets/sources/ui_panel_source_green.png",
+      "status": "generated",
+      "type": "ui"
+    },
+    {
+      "asset_id": "UI_RESULT_PANEL",
+      "provider_kind": "image_gen_reference_chroma_key",
+      "runtime_path": "assets/generated/result_panel.png",
+      "source_path": "assets/sources/result_panel_source_green.png",
+      "status": "generated",
+      "type": "ui"
+    },
+    {
+      "asset_id": "UI_STARTUP_CN",
+      "provider_kind": "image_gen_reference_ui_mockup",
+      "runtime_path": "assets/generated/start_menu_cn.png",
+      "source_path": "references/menu_candidates/start_menu_cn_direct_candidate_001.png",
+      "status": "approved",
+      "type": "ui"
+    }
+  ]
+}

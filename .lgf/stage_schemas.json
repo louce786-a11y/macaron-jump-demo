@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "stages": {
+    "gdd": {
+      "files": ["GDD.md"],
+      "checks": [
+        "has_playable_loop",
+        "has_win_loss_or_exit",
+        "mechanics_have_player_action",
+        "mechanics_have_visible_feedback",
+        "mechanics_have_evidence_plan"
+      ]
+    },
+    "plan": {
+      "files": [
+        "DEV-PLAN.md",
+        "STRUCTURE.md",
+        "SCENES.md",
+        "ASSETS.md",
+        "TEST-PLAN.md",
+        "TAG-PLAN.md"
+      ],
+      "checks": [
+        "all_p0_spec_covered",
+        "all_gdd_mechanics_mapped_to_tasks",
+        "tasks_have_files",
+        "tasks_have_acceptance",
+        "tasks_have_test_plan",
+        "assets_cover_gdd_visual_requirements",
+        "scenes_cover_gdd_flow"
+      ]
+    },
+    "batch1_skeleton": {
+      "files": [
+        "AGENTS.md",
+        "pyproject.toml",
+        "lgf_cli/main.py",
+        "config/stage_schemas.json",
+        "config/check_catalog.json"
+      ],
+      "checks": ["batch1_cli_importable", "batch1_state_machine_defined"]
+    }
+  }
+}

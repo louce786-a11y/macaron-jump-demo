@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "roles": {
+    "worker": {
+      "allow_write": ["src/**", "scenes/**", "assets/**", "test/**", "e2e/**", ".lgf/evidence/**"]
+    },
+    "godot_reviewer": {
+      "allow_write": [".lgf/evidence/**"]
+    },
+    "visual_reviewer": {
+      "allow_write": [".lgf/evidence/**"]
+    },
+    "verifier": {
+      "allow_write": [".lgf/evidence/**", ".lgf/verify_report.json"]
+    },
+    "gameplay_tester": {
+      "allow_write": [".lgf/evidence/**", ".lgf/evaluation.json", "e2e/screenshots/**"]
+    },
+    "bug_fixer": {
+      "allow_write": ["src/**", "scenes/**", "test/**", "e2e/tests/**", "assets/**", "ASSETS.md", "assets/manifest.json", "GAP.md", "MEMORY.md", ".lgf/gaps/**", ".lgf/evidence/**"]
+    },
+    "release_runner": {
+      "allow_write": [".lgf/release/**", ".lgf/evidence/**", "exports/**", "docs/tags/**"]
+    },
+    "evolution_runner": {
+      "allow_write": [".lgf/evolution/**", ".lgf/evidence/**"]
+    }
+  }
+}

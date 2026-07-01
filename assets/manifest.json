@@ -1,0 +1,197 @@
+{
+  "assets": [
+    {
+      "asset_id": "SPR_PLAYER",
+      "type": "character",
+      "runtime_path": "assets/generated/player_mascot.png",
+      "usage": "Player sprite sheet",
+      "status": "generated",
+      "provider_kind": "image_gen_reference_chroma_key",
+      "acceptance": [
+        "matches references/confirmed_style.png",
+        "not simplified vector art",
+        "not placeholder",
+        "runtime PNG"
+      ],
+      "source_path": "assets/sources/player_mascot_source_green.png"
+    },
+    {
+      "asset_id": "SPR_SWEET_SLUG",
+      "type": "enemy",
+      "runtime_path": "assets/generated/sweet_slug.png",
+      "usage": "SweetSlug enemy sprite",
+      "status": "generated",
+      "provider_kind": "image_gen_reference_chroma_key",
+      "acceptance": [
+        "matches references/confirmed_style.png",
+        "not simplified vector art",
+        "not placeholder",
+        "runtime PNG"
+      ],
+      "source_path": "assets/sources/sweet_slug_source_green.png"
+    },
+    {
+      "asset_id": "SPR_STAR_CANDY",
+      "type": "pickup",
+      "runtime_path": "assets/generated/star_candy.png",
+      "usage": "StarCandy pickup",
+      "status": "generated",
+      "provider_kind": "image_gen_reference_chroma_key",
+      "acceptance": [
+        "matches references/confirmed_style.png",
+        "not simplified vector art",
+        "not placeholder",
+        "runtime PNG"
+      ],
+      "source_path": "assets/sources/star_candy_source_green.png"
+    },
+    {
+      "asset_id": "SPR_GOAL",
+      "type": "goal",
+      "runtime_path": "assets/generated/macaron_goal.png",
+      "usage": "Goal door",
+      "status": "generated",
+      "provider_kind": "image_gen_reference_chroma_key",
+      "acceptance": [
+        "matches references/confirmed_style.png",
+        "not simplified vector art",
+        "not placeholder",
+        "runtime PNG"
+      ],
+      "source_path": "assets/sources/macaron_goal_source_green.png"
+    },
+    {
+      "asset_id": "TILE_MACARON",
+      "type": "tileset",
+      "runtime_path": "assets/generated/macaron_tiles.png",
+      "usage": "Macaron platform atlas",
+      "status": "generated",
+      "provider_kind": "image_gen_reference_chroma_key",
+      "acceptance": [
+        "matches references/confirmed_style.png",
+        "not simplified vector art",
+        "not placeholder",
+        "runtime PNG"
+      ],
+      "source_path": "assets/sources/macaron_tiles_source_green.png"
+    },
+    {
+      "asset_id": "PLATFORM_SEGMENT",
+      "type": "tileset_piece",
+      "runtime_path": "assets/generated/platform_segment.png",
+      "usage": "Tight-cropped static platform visual aligned to collision",
+      "status": "generated",
+      "provider_kind": "derived_from_image_gen_asset",
+      "acceptance": [
+        "derived from TILE_MACARON",
+        "transparent margins removed",
+        "collision-aligned runtime PNG"
+      ],
+      "source_path": "assets/generated/macaron_tiles.png"
+    },
+    {
+      "asset_id": "PLATFORM_SMALL",
+      "type": "tileset_piece",
+      "runtime_path": "assets/generated/platform_small.png",
+      "usage": "Tight-cropped moving platform visual aligned to collision",
+      "status": "generated",
+      "provider_kind": "derived_from_image_gen_asset",
+      "acceptance": [
+        "derived from TILE_MACARON",
+        "transparent margins removed",
+        "collision-aligned runtime PNG"
+      ],
+      "source_path": "assets/generated/macaron_tiles.png"
+    },
+    {
+      "asset_id": "BG_CREAM_MEADOW",
+      "type": "background",
+      "runtime_path": "assets/generated/background_cream_meadow.png",
+      "usage": "Level 1 background",
+      "status": "generated",
+      "provider_kind": "image_gen_reference_panorama",
+      "acceptance": [
+        "matches references/confirmed_style.png",
+        "not simplified vector art",
+        "not placeholder",
+        "runtime PNG"
+      ],
+      "source_path": "assets/sources/background_cream_meadow_source.png"
+    },
+    {
+      "asset_id": "BG_FROSTING_ISLANDS",
+      "type": "background",
+      "runtime_path": "assets/generated/background_frosting_islands.png",
+      "usage": "Level 2 background",
+      "status": "generated",
+      "provider_kind": "image_gen_reference_panorama",
+      "acceptance": [
+        "matches references/confirmed_style.png",
+        "not simplified vector art",
+        "not placeholder",
+        "runtime PNG"
+      ],
+      "source_path": "assets/sources/background_frosting_islands_source.png"
+    },
+    {
+      "asset_id": "BG_MACARON_GATE",
+      "type": "background",
+      "runtime_path": "assets/generated/background_macaron_gate.png",
+      "usage": "Level 3 background",
+      "status": "generated",
+      "provider_kind": "image_gen_reference_panorama",
+      "acceptance": [
+        "matches references/confirmed_style.png",
+        "not simplified vector art",
+        "not placeholder",
+        "runtime PNG"
+      ],
+      "source_path": "assets/sources/background_macaron_gate_source.png"
+    },
+    {
+      "asset_id": "UI_PANEL",
+      "type": "ui",
+      "runtime_path": "assets/generated/ui_panel.png",
+      "usage": "HUD and menu panel texture",
+      "status": "generated",
+      "provider_kind": "image_gen_reference_chroma_key",
+      "acceptance": [
+        "matches references/confirmed_style.png",
+        "not simplified vector art",
+        "not placeholder",
+        "runtime PNG"
+      ],
+      "source_path": "assets/sources/ui_panel_source_green.png"
+    },
+    {
+      "asset_id": "UI_RESULT_PANEL",
+      "type": "ui",
+      "runtime_path": "assets/generated/result_panel.png",
+      "usage": "Result popup panel texture",
+      "status": "generated",
+      "provider_kind": "image_gen_reference_chroma_key",
+      "acceptance": [
+        "matches references/confirmed_style.png",
+        "not simplified vector art",
+        "not placeholder",
+        "runtime PNG"
+      ],
+      "source_path": "assets/sources/result_panel_source_green.png"
+    },
+    {
+      "asset_id": "UI_STARTUP_CN",
+      "type": "ui",
+      "runtime_path": "assets/generated/start_menu_cn.png",
+      "usage": "Approved Chinese story-driven startup screen",
+      "status": "approved",
+      "provider_kind": "image_gen_reference_ui_mockup",
+      "acceptance": [
+        "matches references/confirmed_style.png",
+        "Chinese startup hook approved by lgf startup approve",
+        "not placeholder",
+        "runtime PNG"
+      ],
+      "source_path": "references/menu_candidates/start_menu_cn_direct_candidate_001.png"
+    }
+  ]
+}

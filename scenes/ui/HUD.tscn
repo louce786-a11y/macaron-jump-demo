@@ -1,0 +1,112 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/HUD.gd" id="1_hud_script"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hud_surface"]
+bg_color = Color(1, 0.965, 0.91, 0.74)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(1, 0.718, 0.784, 0.95)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+shadow_color = Color(0.545, 0.369, 0.29, 0.2)
+shadow_size = 6
+shadow_offset = Vector2(0, 2)
+
+[node name="HUD" type="CanvasLayer"]
+script = ExtResource("1_hud_script")
+
+[node name="Root" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 92.0
+grow_horizontal = 2
+
+[node name="HealthSurface" type="Panel" parent="Root"]
+layout_mode = 0
+offset_left = 44.0
+offset_top = 22.0
+offset_right = 164.0
+offset_bottom = 70.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_hud_surface")
+
+[node name="StarsSurface" type="Panel" parent="Root"]
+layout_mode = 0
+offset_left = 204.0
+offset_top = 22.0
+offset_right = 356.0
+offset_bottom = 70.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_hud_surface")
+
+[node name="LevelSurface" type="Panel" parent="Root"]
+layout_mode = 0
+offset_left = 404.0
+offset_top = 22.0
+offset_right = 718.0
+offset_bottom = 70.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_hud_surface")
+
+[node name="Health" type="Label" parent="Root"]
+layout_mode = 0
+offset_left = 60.0
+offset_top = 28.0
+offset_right = 180.0
+offset_bottom = 66.0
+theme_override_colors/font_color = Color(0.96, 0.25, 0.36, 1)
+theme_override_colors/font_outline_color = Color(1, 0.965, 0.91, 1)
+theme_override_colors/font_shadow_color = Color(0.545, 0.369, 0.29, 0.42)
+theme_override_constants/outline_size = 5
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+theme_override_font_sizes/font_size = 28
+text = "♥♥♥"
+
+[node name="StarIcon" type="Label" parent="Root"]
+layout_mode = 0
+offset_left = 220.0
+offset_top = 29.0
+offset_right = 250.0
+offset_bottom = 66.0
+theme_override_colors/font_color = Color(1, 0.78, 0.18, 1)
+theme_override_colors/font_outline_color = Color(0.38, 0.23, 0.25, 1)
+theme_override_colors/font_shadow_color = Color(0.545, 0.369, 0.29, 0.42)
+theme_override_constants/outline_size = 4
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+theme_override_font_sizes/font_size = 26
+text = "★"
+
+[node name="Stars" type="Label" parent="Root"]
+layout_mode = 0
+offset_left = 252.0
+offset_top = 31.0
+offset_right = 390.0
+offset_bottom = 66.0
+theme_override_colors/font_color = Color(0.38, 0.23, 0.25, 1)
+theme_override_colors/font_outline_color = Color(1, 0.965, 0.91, 1)
+theme_override_colors/font_shadow_color = Color(0.545, 0.369, 0.29, 0.42)
+theme_override_constants/outline_size = 5
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+theme_override_font_sizes/font_size = 24
+text = "00 / 00"
+
+[node name="Level" type="Label" parent="Root"]
+layout_mode = 0
+offset_left = 420.0
+offset_top = 31.0
+offset_right = 760.0
+offset_bottom = 66.0
+theme_override_colors/font_color = Color(0.38, 0.23, 0.25, 1)
+theme_override_colors/font_outline_color = Color(1, 0.965, 0.91, 1)
+theme_override_colors/font_shadow_color = Color(0.545, 0.369, 0.29, 0.42)
+theme_override_constants/outline_size = 5
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+theme_override_font_sizes/font_size = 22
+text = "Level 1"

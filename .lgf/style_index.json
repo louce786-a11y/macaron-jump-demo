@@ -1,0 +1,31 @@
+{
+  "approved_reference": "references/confirmed_style.png",
+  "approved_reference_sha256": "sha256:714cf94189660f0f8b4800fe6d15704e6062b2b609e31f0fa822a5d89da06b70",
+  "avoid": [
+    "placeholder art",
+    "greybox blocks",
+    "programmer UI",
+    "mixed asset packs",
+    "Mario or Nintendo visual motifs",
+    "dark gritty style",
+    "realistic 3D render"
+  ],
+  "palette": {
+    "blueberry_purple": "#C9B6FF",
+    "butter_yellow": "#FFE6A7",
+    "cocoa_accent": "#8B5E4A",
+    "cream_white": "#FFF6E8",
+    "mint_green": "#A8E6CF",
+    "sky_blue": "#BDE7FF",
+    "strawberry_pink": "#FFB7C8"
+  },
+  "quality_bar": "polished in-game 2D platformer screenshot quality, no placeholders",
+  "style": "cute macaron dessert-world 2D hand-painted cartoon platformer",
+  "visual_rules": [
+    "foreground platforms must read clearly over background",
+    "playable collision tops need clear edges",
+    "HUD must remain readable on bright pastel scenes",
+    "sprites need rounded silhouettes and cohesive lighting",
+    "background layers must not obscure the player path"
+  ]
+}

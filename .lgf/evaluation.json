@@ -1,0 +1,8 @@
+{
+  "mode": "headless_logic",
+  "result": "approved",
+  "screenshots": [
+    "e2e/screenshots/fixture.png"
+  ],
+  "stage": "evaluation_approved"
+}

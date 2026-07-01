@@ -1,0 +1,26 @@
+{"command": "lgf init", "from": "empty", "status": "completed", "to": "initialized", "ts": "2026-07-01T02:57:12.182673Z"}
+{"command": "lgf interview start", "from": "initialized", "status": "completed", "to": "pm_interview_in_progress", "ts": "2026-07-01T03:44:46.779658Z"}
+{"command": "lgf plan", "from": "pm_interview_in_progress", "status": "completed", "to": "plan_ready", "ts": "2026-07-01T03:52:35.378389Z"}
+{"command": "lgf verify", "from": "plan_ready", "status": "completed", "to": "verified", "ts": "2026-07-01T04:04:54.802458Z"}
+{"command": "lgf evaluate", "from": "verified", "status": "completed", "to": "evaluation_approved", "ts": "2026-07-01T04:05:02.613658Z"}
+{"command": "lgf build", "from": "evaluation_approved", "status": "completed", "to": "built", "ts": "2026-07-01T04:05:25.802594Z"}
+{"command": "lgf review", "from": "evaluation_approved", "status": "completed", "to": "reviewed", "ts": "2026-07-01T04:05:25.802481Z"}
+{"command": "lgf verify", "from": "reviewed", "status": "completed", "to": "verified", "ts": "2026-07-01T04:06:14.662090Z"}
+{"command": "lgf evaluate", "from": "verified", "status": "completed", "to": "evaluation_approved", "ts": "2026-07-01T04:06:22.766330Z"}
+{"command": "lgf verify", "from": "evaluation_approved", "status": "completed", "to": "verified", "ts": "2026-07-01T04:07:07.928611Z"}
+{"command": "lgf evaluate", "from": "verified", "status": "completed", "to": "evaluation_approved", "ts": "2026-07-01T04:07:14.936717Z"}
+{"command": "lgf verify", "from": "evaluation_approved", "status": "completed", "to": "verified", "ts": "2026-07-01T04:08:34.864527Z"}
+{"command": "lgf evaluate", "from": "verified", "status": "completed", "to": "evaluation_approved", "ts": "2026-07-01T04:08:40.663863Z"}
+{"command": "lgf verify", "from": "evaluation_approved", "status": "completed", "to": "verified", "ts": "2026-07-01T04:49:12.535753Z"}
+{"command": "lgf evaluate", "from": "verified", "status": "completed", "to": "evaluation_approved", "ts": "2026-07-01T04:49:33.404403Z"}
+{"command": "lgf verify", "from": "evaluation_approved", "status": "completed", "to": "verified", "ts": "2026-07-01T05:25:55.726382Z"}
+{"command": "lgf verify", "from": "verified", "status": "completed", "to": "verified", "ts": "2026-07-01T05:35:44.754324Z"}
+{"command": "lgf evaluate", "from": "verified", "status": "completed", "to": "evaluation_approved", "ts": "2026-07-01T05:36:03.168532Z"}
+{"command": "lgf verify", "from": "evaluation_approved", "status": "completed", "to": "verified", "ts": "2026-07-01T05:37:22.548215Z"}
+{"command": "lgf evaluate", "from": "verified", "status": "completed", "to": "evaluation_approved", "ts": "2026-07-01T05:38:12.832651Z"}
+{"command": "lgf verify", "from": "evaluation_approved", "status": "completed", "to": "verified", "ts": "2026-07-01T05:39:54.066980Z"}
+{"command": "lgf verify", "from": "verified", "status": "completed", "to": "verified", "ts": "2026-07-01T06:03:33.953118Z"}
+{"command": "lgf verify", "from": "verified", "status": "completed", "to": "verified", "ts": "2026-07-01T07:00:10.552125Z"}
+{"command": "lgf verify", "from": "verified", "status": "completed", "to": "verified", "ts": "2026-07-01T07:01:09.512518Z"}
+{"command": "lgf verify", "from": "verified", "status": "completed", "to": "verified", "ts": "2026-07-01T07:37:42.140327Z"}
+{"command": "lgf verify", "from": "verified", "status": "completed", "to": "verified", "ts": "2026-07-01T07:54:23.250797Z"}

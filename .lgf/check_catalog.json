@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "checks": {
+    "has_playable_loop": {
+      "type": "markdown_required_section",
+      "target": "GDD.md",
+      "requires_evidence": true
+    },
+    "has_win_loss_or_exit": {
+      "type": "markdown_required_section",
+      "target": "GDD.md",
+      "requires_evidence": true
+    },
+    "mechanics_have_player_action": {
+      "type": "gdd_mechanics_table",
+      "target": "GDD.md",
+      "required_columns": ["ID", "机制", "玩家操作"],
+      "requires_evidence": true
+    },
+    "mechanics_have_visible_feedback": {
+      "type": "gdd_mechanics_table",
+      "target": "GDD.md",
+      "required_columns": ["ID", "机制", "可见反馈"],
+      "requires_evidence": true
+    },
+    "mechanics_have_evidence_plan": {
+      "type": "gdd_mechanics_table",
+      "target": "GDD.md",
+      "required_columns": ["ID", "机制", "玩家操作", "系统响应", "可见反馈", "验收证据"],
+      "requires_evidence": true
+    },
+    "all_p0_spec_covered": {
+      "type": "coverage_index",
+      "target": ".lgf/spec_index.json",
+      "requires_evidence": true
+    },
+    "all_gdd_mechanics_mapped_to_tasks": {
+      "type": "coverage_index",
+      "target": ".lgf/task_graph.json",
+      "requires_evidence": true
+    },
+    "tasks_have_files": {
+      "type": "task_graph",
+      "target": ".lgf/task_graph.json",
+      "requires_evidence": true
+    },
+    "tasks_have_acceptance": {
+      "type": "task_graph",
+      "target": ".lgf/task_graph.json",
+      "requires_evidence": true
+    },
+    "tasks_have_test_plan": {
+      "type": "task_graph",
+      "target": ".lgf/test_matrix.json",
+      "requires_evidence": true
+    },
+    "assets_cover_gdd_visual_requirements": {
+      "type": "asset_index",
+      "target": ".lgf/asset_index.json",
+      "requires_evidence": true
+    },
+    "scenes_cover_gdd_flow": {
+      "type": "scene_index",
+      "target": "SCENES.md",
+      "requires_evidence": true
+    },
+    "batch1_cli_importable": {
+      "type": "python3_import",
+      "target": "lgf_cli.main",
+      "requires_evidence": true
+    },
+    "batch1_state_machine_defined": {
+      "type": "python3_import",
+      "target": "lgf_cli.orchestrator.state",
+      "requires_evidence": true
+    }
+  }
+}

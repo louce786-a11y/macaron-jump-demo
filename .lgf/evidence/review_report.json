@@ -1,0 +1,6 @@
+{
+  "findings": [],
+  "permission_model": "read-only reviewer; source modifications are forbidden by LGF diff gate",
+  "result": "pass",
+  "stage": "reviewed"
+}

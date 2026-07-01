@@ -1,0 +1,14 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://scripts/levels/LevelController.gd" id="1_controller"]
+[ext_resource type="Texture2D" path="res://assets/generated/background_macaron_gate.png" id="2_bg"]
+[ext_resource type="PackedScene" path="res://scenes/levels/GoalDoor.tscn" id="3_GoalDoor"]
+[ext_resource type="Script" path="res://scripts/levels/MovingPlatform.gd" id="4_MovingPlatform"]
+[ext_resource type="PackedScene" path="res://scenes/enemies/SweetSlug.tscn" id="5_SweetSlug"]
+[ext_resource type="PackedScene" path="res://scenes/pickups/StarCandy.tscn" id="6_star"]
+
+[node name="Level03_MacaronGate" type="Node2D" groups=["level_controller"]]
+script = ExtResource("1_controller")
+level_index = 2
+level_title = "Macaron Gate"
+background_texture = ExtResource("2_bg")

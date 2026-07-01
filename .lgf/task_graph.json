@@ -1,0 +1,165 @@
+{
+  "tasks": [
+    {
+      "acceptance": [
+        "project.godot defines main scene, input map, and autoloads",
+        "python3 -m unittest test.smoke.test_project_files passes"
+      ],
+      "allowed_files": [
+        "project.godot",
+        "scripts/autoload/**",
+        "test/smoke/**"
+      ],
+      "depends_on": [],
+      "evidence": [
+        "python3 -m unittest test.smoke.test_project_files",
+        "godot --headless --path . --quit"
+      ],
+      "forbidden_files": [
+        "GAME-SPEC.md",
+        "GDD.md"
+      ],
+      "role": "worker",
+      "status": "completed",
+      "tag": "v0.1.0",
+      "task_id": "T-001",
+      "test_commands": [
+        "python3 -m unittest test.smoke.test_project_files",
+        "godot --headless --path . --quit"
+      ]
+    },
+    {
+      "acceptance": [
+        "core GDScript files exist and map to GDD mechanics M-001 through M-010",
+        "Godot project loads headlessly"
+      ],
+      "allowed_files": [
+        "scripts/**",
+        "test/smoke/**"
+      ],
+      "depends_on": [
+        "T-001"
+      ],
+      "evidence": [
+        "python3 -m unittest test.smoke.test_gdscript_content",
+        "godot --headless --path . --script test/godot/load_levels.gd"
+      ],
+      "forbidden_files": [
+        "GAME-SPEC.md",
+        "GDD.md"
+      ],
+      "role": "worker",
+      "status": "completed",
+      "tag": "v0.1.0",
+      "task_id": "T-002",
+      "test_commands": [
+        "python3 -m unittest test.smoke.test_gdscript_content",
+        "godot --headless --path . --quit"
+      ]
+    },
+    {
+      "acceptance": [
+        "required PNG assets exist under assets/generated",
+        "asset dimensions and file sizes rule out fake placeholder images",
+        "assets/manifest.json and .lgf/asset_index.json list runtime assets"
+      ],
+      "allowed_files": [
+        "assets/**",
+        ".lgf/asset_index.json",
+        "test/smoke/**"
+      ],
+      "depends_on": [
+        "T-001"
+      ],
+      "evidence": [
+        "python3 -m unittest test.smoke.test_assets"
+      ],
+      "forbidden_files": [
+        "GAME-SPEC.md",
+        "GDD.md"
+      ],
+      "role": "worker",
+      "status": "completed",
+      "tag": "v0.1.0",
+      "task_id": "T-003",
+      "test_commands": [
+        "python3 -m unittest test.smoke.test_assets"
+      ]
+    },
+    {
+      "acceptance": [
+        "all gameplay, UI, entity, and level scenes exist",
+        "three levels reference macaron style assets and core scripts",
+        "Godot project loads headlessly"
+      ],
+      "allowed_files": [
+        "scenes/**",
+        "scripts/**",
+        "assets/**",
+        "test/smoke/**"
+      ],
+      "depends_on": [
+        "T-001",
+        "T-002",
+        "T-003"
+      ],
+      "evidence": [
+        "python3 -m unittest test.smoke.test_scene_files",
+        "godot --headless --path . --script test/godot/load_levels.gd"
+      ],
+      "forbidden_files": [
+        "GAME-SPEC.md",
+        "GDD.md"
+      ],
+      "role": "worker",
+      "status": "completed",
+      "tag": "v0.1.0",
+      "task_id": "T-004",
+      "test_commands": [
+        "python3 -m unittest test.smoke.test_scene_files",
+        "godot --headless --path . --quit"
+      ]
+    },
+    {
+      "acceptance": [
+        "all smoke tests pass",
+        "Godot headless load exits 0",
+        "LGF verify records pass evidence"
+      ],
+      "allowed_files": [
+        ".lgf/**",
+        "test/**",
+        "docs/**",
+        "DEV-PLAN.md",
+        "STRUCTURE.md",
+        "SCENES.md",
+        "ASSETS.md",
+        "TEST-PLAN.md",
+        "TAG-PLAN.md"
+      ],
+      "depends_on": [
+        "T-004"
+      ],
+      "evidence": [
+        "python3 -m unittest discover -s test/smoke -p 'test_*.py'",
+        "godot --headless --path . --quit",
+        "godot --headless --path . --script test/godot/load_levels.gd",
+        "/Users/omg/Documents/LGF/.venv/bin/lgf verify --scope v0.1.0",
+        "/Users/omg/Documents/LGF/.venv/bin/lgf evaluate"
+      ],
+      "forbidden_files": [
+        "GAME-SPEC.md",
+        "GDD.md"
+      ],
+      "role": "verifier",
+      "status": "completed",
+      "tag": "v0.1.0",
+      "task_id": "T-005",
+      "test_commands": [
+        "python3 -m unittest discover -s test/smoke -p 'test_*.py'",
+        "godot --headless --path . --quit",
+        "/Users/omg/Documents/LGF/.venv/bin/lgf verify --scope v0.1.0"
+      ]
+    }
+  ]
+}

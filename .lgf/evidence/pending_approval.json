@@ -1,0 +1,9 @@
+{
+  "approval_type": "gdd_approval",
+  "artifact": "GDD.md",
+  "artifact_exists": true,
+  "artifact_sha256": "sha256:6bc4c362e8d7238d4bfe5910bd1e7a337744118968846c44ff5568ec4a9aa016",
+  "reason": "GDD requires explicit human approval",
+  "required_command": "lgf gdd approve",
+  "status": "blocked"
+}

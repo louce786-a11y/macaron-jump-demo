@@ -1,0 +1,8 @@
+{
+  "artifacts": [
+    "project.godot",
+    "assets/manifest.json"
+  ],
+  "result": "pass",
+  "stage": "built"
+}

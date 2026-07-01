@@ -1,0 +1,8 @@
+{
+  "mechanics": [
+    "movement",
+    "win_loss_or_exit"
+  ],
+  "mode": "headless_logic",
+  "result": "pass"
+}

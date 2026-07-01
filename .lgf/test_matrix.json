@@ -1,0 +1,67 @@
+{
+  "tests": [
+    {
+      "command": "python3 -m unittest test.smoke.test_project_files",
+      "covers": [
+        "T-001",
+        "project config",
+        "autoloads",
+        "input map"
+      ]
+    },
+    {
+      "command": "python3 -m unittest test.smoke.test_gdscript_content",
+      "covers": [
+        "T-002",
+        "GDD mechanics M-001..M-010"
+      ]
+    },
+    {
+      "command": "python3 -m unittest test.smoke.test_assets",
+      "covers": [
+        "T-003",
+        "no fake placeholder PNGs",
+        "asset manifest"
+      ]
+    },
+    {
+      "command": "python3 -m unittest test.smoke.test_scene_files",
+      "covers": [
+        "T-004",
+        "scene coverage",
+        "level coverage"
+      ]
+    },
+    {
+      "command": "godot --headless --path . --quit",
+      "covers": [
+        "Godot project load",
+        "script parse"
+      ]
+    },
+    {
+      "command": "godot --headless --path . --script test/godot/load_levels.gd",
+      "covers": [
+        "level scene instantiation",
+        "procedural level build"
+      ]
+    },
+    {
+      "command": "godot --headless --path . --script test/godot/acceptance.gd",
+      "covers": [
+        "three-level acceptance",
+        "collectibles",
+        "enemy counts",
+        "moving platforms",
+        "damage and respawn",
+        "pause and result flow"
+      ]
+    },
+    {
+      "command": "/Users/omg/Documents/LGF/.venv/bin/lgf verify --scope v0.1.0",
+      "covers": [
+        "LGF verification evidence"
+      ]
+    }
+  ]
+}

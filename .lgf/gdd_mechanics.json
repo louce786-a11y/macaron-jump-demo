@@ -1,0 +1,86 @@
+{
+  "mechanics": [
+    {
+      "evidence_plan": "键盘输入可移动；角色不穿墙；镜头跟随稳定",
+      "id": "M-001",
+      "mechanism": "横向移动",
+      "player_action": "按 move_left / move_right",
+      "system_response": "Player 使用 CharacterBody2D 水平加速、减速、翻转朝向",
+      "visible_feedback": "主角跑步动画、朝向翻转、Camera2D 跟随"
+    },
+    {
+      "evidence_plan": "可完成每关主要跳跃；落地状态正确恢复",
+      "id": "M-002",
+      "mechanism": "跳跃与下落",
+      "player_action": "按 jump",
+      "system_response": "Player 获得向上速度，受重力下落，可落回平台",
+      "visible_feedback": "jump/fall/landing 动画、跳跃尘土、落地小云"
+    },
+    {
+      "evidence_plan": "每关收集物可拾取；HUD 数字准确",
+      "id": "M-003",
+      "mechanism": "收集星星糖",
+      "player_action": "触碰 StarCandy",
+      "system_response": "收集物计数增加并从关卡移除",
+      "visible_feedback": "星星闪光、收集音效、HUD 计数更新"
+    },
+    {
+      "evidence_plan": "敌人不掉出巡逻区域；踩踏和受伤判定可区分",
+      "id": "M-004",
+      "mechanism": "SweetSlug 敌人巡逻",
+      "player_action": "避开或从上方踩中敌人",
+      "system_response": "敌人在平台上左右巡逻；侧面碰撞伤害玩家；上方踩中消灭敌人",
+      "visible_feedback": "敌人爬行动画、被踩压扁/消失、玩家反弹"
+    },
+    {
+      "evidence_plan": "掉落、碰撞、生命耗尽流程可重复验证",
+      "id": "M-005",
+      "mechanism": "危险区域与受伤",
+      "player_action": "掉入坑洞或碰到 hazard / 敌人",
+      "system_response": "玩家扣血，短暂无敌，重生到安全点；生命为 0 时失败",
+      "visible_feedback": "受伤闪烁、心形 HUD 减少、失败面板"
+    },
+    {
+      "evidence_plan": "第 2、3 关移动平台稳定，不穿模",
+      "id": "M-006",
+      "mechanism": "移动平台",
+      "player_action": "跳到移动平台上",
+      "system_response": "平台沿预设路径移动并携带玩家",
+      "visible_feedback": "平台平滑移动，玩家站立不抖动"
+    },
+    {
+      "evidence_plan": "3 个关卡都能触发通关；第 3 关显示 demo 完成",
+      "id": "M-007",
+      "mechanism": "终点门通关",
+      "player_action": "触碰 GoalDoor",
+      "system_response": "当前关卡结算；进入下一关或 demo 完成界面",
+      "visible_feedback": "终点门亮起、彩带/星星粒子、胜利音效、结果面板"
+    },
+    {
+      "evidence_plan": "pause、restart、quit 在菜单和关卡中可达",
+      "id": "M-008",
+      "mechanism": "暂停、重开、退出",
+      "player_action": "按 pause / restart / quit 或点击 UI",
+      "system_response": "暂停菜单打开；当前关卡重开；返回菜单或退出",
+      "visible_feedback": "暂停面板、按钮反馈、场景切换"
+    },
+    {
+      "evidence_plan": "UI 可读；不遮挡关键平台和角色",
+      "id": "M-009",
+      "mechanism": "HUD 与结算",
+      "player_action": "游玩、收集、受伤、通关",
+      "system_response": "HUD 同步生命、收集数、关卡名；结算展示通关状态",
+      "visible_feedback": "顶部心形、星星糖计数、Level 标签、ResultPanel"
+    },
+    {
+      "evidence_plan": "画面无占位符；素材质量达到 confirmed style 标准",
+      "id": "M-010",
+      "mechanism": "美术与音效反馈",
+      "player_action": "执行核心动作",
+      "system_response": "播放对应动画、粒子、音效和背景音乐",
+      "visible_feedback": "马卡龙风格统一，无灰盒或临时素材"
+    }
+  ],
+  "source": "GDD.md",
+  "source_sha256": "sha256:6bc4c362e8d7238d4bfe5910bd1e7a337744118968846c44ff5568ec4a9aa016"
+}

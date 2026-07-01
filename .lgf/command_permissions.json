@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "commands": {
+    "finalize": {
+      "allow_commands": ["git status", "git add", "git commit", "git tag", "git rev-parse"]
+    },
+    "release": {
+      "allow_commands": ["godot --headless", "godot --export-release", "python3 tools/privacy_scan.py"]
+    },
+    "batch1": {
+      "allow_commands": ["python3 -m pytest", "python3 -m compileall", "python3 -m lgf_cli.main"]
+    }
+  }
+}
